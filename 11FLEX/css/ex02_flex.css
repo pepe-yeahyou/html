@@ -1,0 +1,42 @@
+* {
+    margin:0;
+    padding:0;
+}
+
+.box {
+    background-color: yellow;
+    padding:10px;
+}
+
+.box .item, .item_sh{
+    background-color: green;
+    margin: 10px;
+    height:50px;
+}
+.container{
+    background-color: aqua;
+    height: 300px;
+    display: flex;
+}
+
+.item{
+    /* 기본 너비 - width로 대체가능 */
+    flex-basis:100px;    
+}
+/* flex-grow 0 - defalut(변함없음)*/
+.item1{flex-grow:0; align-self:center;}
+.item2{flex-grow:2; align-self:flex-end;}
+.item3{flex-grow:5; align-self:flex-start;}
+
+.item_sh{flex-basis:300px;;}
+/* flex-shrink 0 - default(변함없음)*/
+.item4{flex-shrink:0;}
+.item5{flex-shrink:1;}
+.item6{flex-shrink:3;}
+
+/* flex : item의 너비(grow / shrink / basis를 한번에 쓰는 속성) */
+
+.ord1{order:1};
+.ord1{order:3};
+.ord1{order:2};
+

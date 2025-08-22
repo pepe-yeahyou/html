@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가상선택자</title>
+    
+    <style>
+        /* 마우스가 닿을때 반응함 */
+        /* .list > li:hover {background-color: aqua;} */
+        .list > li >a:hover {background-color: yellowgreen;}
+        /* 마우스를 클릭할때 반응함 */
+        .title:active{background-color: aqua;}
+        
+        .aaa:focus{border:3px solid red; outline:none;}
+        /* .bbb:checked{width: 100px;} */
+        
+        .bbb{
+            appearance:none; /* input, select 태그들의 기본 디자인을 없애는 속성*/
+            border: 1px solid cyan;
+            width: 15px;
+            height: 15px;
+             ;}
+        .bbb:checked{background-color: brown;}
+
+    </style>
+
+
+</head>
+<body>
+
+    <ul class="list">
+        <li><a href="#">목록1</a></li>
+        <li><a href="#">목록2</a></li>
+        <li><a href="#">목록3</a></li>
+    </ul>
+    <p class="title">액티브</p>
+
+    <!-- check 상태 선택자 -->
+    <input type="text" class="aaa">
+
+    <input type="checkbox" class="bbb">
+
+    
+</body>
+</html>

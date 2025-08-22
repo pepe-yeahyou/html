@@ -1,0 +1,158 @@
+* {
+    padding :0;
+    margin :0;
+}
+li, ul, ol, dd, dl{
+    list-style:none;
+}
+a {
+    text-decoration: none;
+}
+img{
+    max-width:100%;
+    height: auto;
+}
+
+/* 767px 이상 */
+@media(min-width: 767px){
+    #wrap{
+        width: 960px;
+        margin: 0 auto;
+    }
+    .logo{
+        background-image: url('../08.img/bg.png');
+        height: 280px;
+        
+    }
+    .logo > h3{
+        padding: 30px 30px;
+        color: yellowgreen;
+    }
+    .nav{
+        text-align: center;
+        background-color: lightblue;
+    }
+    .nav > ul > li{
+        padding: 20px 30px;
+        display:inline-block;
+    }
+    .nav > ul > li> a{
+        display: block;
+        color: darkcyan;
+    }
+    .nav > ul > li:hover{
+        border-bottom: 3px solid red;
+        background-color: darkgray;
+    }
+
+    .sec{
+        /* margin-top:20px; */
+        width:960px;
+        overflow:hidden;
+    }
+    .left{
+        width:700px;
+        float:left;
+        padding:20px;
+    }
+    
+    .right{
+        width:200px;
+        padding: 10px;
+        float:right;
+        background-color: lightgray;
+        height: 500px;
+    }
+
+    #footer{
+        background-color: darkturquoise;
+        text-align: center;
+        color: lightcyan;
+        padding:10px 0;
+    }
+    
+}
+
+
+
+/* mobile design */
+
+@media(max-width: 766px){
+    #wrap{
+        width: 100%;
+        margin: 0 auto;
+        /* 최소 350px로 설정하고, 그 이상부터 가변 */
+        min-width: 350px; 
+    }
+    .logo{
+        background-image: url('../08.img/bg.png');
+        height: 280px;
+        
+    }
+    .logo > h3{
+        /* padding: 30px 30px; */
+        color: red;
+    }
+    .nav{
+        text-align: center;
+        background-color: chartreuse;
+    }
+    .nav > ul > li{
+        /* padding: 20px 30px; */
+        text-align: center;
+        padding: 5px 0;
+        /* display:block; */
+        /* display:inline-block; */
+    }
+    .nav > ul > li> a{
+        /* display: block; */
+        
+        color:blueviolet;
+    }
+    .nav > ul > li:hover{
+        border-bottom: 3px solid red;
+        background-color: darkgray;
+    }
+
+    .sec{
+        margin-top:20px;
+        width:100%;
+        /* margin: 20px; */
+        /* overflow:hidden; */
+    }
+    .left{
+        display: block;
+        width:100%;
+        /* float:left; */
+        /* padding:20px; */
+    }
+    .left > p, h3{
+        width:100%;
+        margin-bottom:10px;
+    }    
+    .right{
+        /* display: block; */
+        width: 100%;
+        /* padding: 10px; */
+        /* float:right; */
+        background-color: cornflowerblue;
+        height: 500px;
+    }
+    
+    .right > img{
+        width : 100%;
+        height: 160px;
+        /* padding: 0 10px; */
+        box-sizing: border-box;
+        /* display:block; */
+    }
+
+    #footer{
+        width: 100%;
+        background-color:yellowgreen;
+        text-align: center;
+        color: lightcyan;
+        padding:10px 0;
+    }
+    
+}

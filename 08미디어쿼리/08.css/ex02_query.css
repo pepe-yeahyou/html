@@ -1,0 +1,57 @@
+/* 공통선언 부분은 바깥에서 처리 
+   반응형 디자인은 너비를 %로 처리함.
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* 개별적인 내용은 내부에서 처리 */
+
+/* 너비 1240px 이상일때 동작 (PC Size)*/
+@media(min-width:1240px){
+    .box{
+        background-color: lime;
+        /* box 6개 배치 */
+        width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+    .box > li{
+        float: left;
+        width:16.6666%;
+        box-sizing: border-box;
+    }
+}
+/* 너비 767~1239px 일때 동작 (Tablet Size)*/
+@media(max-width:1239px) and (min-width:767px) {
+    .box{
+        background-color: cyan;
+        /* box 4개 배치 */
+        width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+    .box > li{
+        float: left;
+        width:25%;
+        box-sizing: border-box;
+    }
+}
+/* 너비 766px일때 동작 (Mobile Size) */
+@media(max-width:766px){
+    .box{
+        background-color: cornflowerblue;
+        /* box 2개 배치 */
+        width: 80%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+    .box > li{
+        float: left;
+        width:50%;
+        box-sizing: border-box;
+    }
+}

@@ -1,0 +1,141 @@
+*{
+    padding:0;
+    margin:0;
+}
+ul, li, dd, dl, ol, a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+
+#header_top{
+    position:relative;
+    border-bottom:3px solid darkviolet
+}
+
+.head_bg{
+    height: 300px;
+    background-color: aqua;
+}
+.top_menu{
+    text-align: left;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.top_menu > li{
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.top_sub{
+    text-align: left;
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+
+.top_sub > li{
+    display: inline-block;
+    margin: 0 5px;
+}
+.top_img{
+    text-align: center;
+}
+.top_img > img{
+    padding-top: 50px;
+    width : 50%;
+    height : 200px;
+}
+
+
+/* article */
+#art_bg{
+    background-image: url('../00.img/pepe_2.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 1000px;
+}
+.center{
+    padding-top: 300px;
+}
+
+.center_item{
+    text-align: center;
+}
+.center_item > li {
+    display:inline-block;
+}
+.center_item > li > textarea{
+    border-radius: 20px;
+    background-color: bisque;
+    width: 500px;
+}
+.center_item > li > textarea:hover{
+    background-color: lightgray;
+}
+
+.btn{
+    padding-top: 20px;
+    text-align: center;
+}
+
+.btn > button{
+    margin: 0 10px;
+    border-radius: 15px;
+    width: 100px;
+    height: 35px;
+    background-color: black;
+    color: white;
+    
+}
+
+/* footer */
+#foot{
+    background-color: lightyellow;
+}
+
+/* local */
+.local{
+    overflow:hidden;
+    padding: 10px 0;
+}
+.local > p{
+    float:right;
+    padding : 10px 20px 0 0;
+}
+
+.bot{
+    border-top: 2px solid darkcyan;
+}
+
+.bot_ctn{
+    overflow: hidden;
+}
+
+.bot_ctn > li:nth-child(1) {
+    float:left;
+    margin: 0 10px;
+}
+.bot_ctn > li:nth-child(2) {
+    float:left;
+    margin: 0 10px;
+}
+.bot_ctn > li:nth-child(3) {
+    float:left;
+    margin: 0 10px;
+}
+.bot_ctn > li:nth-child(4) {
+    float:right;
+    margin: 0 10px;
+}
+.bot_ctn > li:nth-child(5) {
+    float:right;
+    margin: 0 10px;
+}
+.bot_ctn > li:nth-child(6) {
+    float:right;
+    margin: 0 10px;
+}

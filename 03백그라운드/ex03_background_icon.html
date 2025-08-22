@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background_icon</title>
+
+    <style>
+        /* 이미지 내 아이콘을 추출하는 css (대충 윌리를찾아라 같은 느낌) */
+        .icon{
+            width:40px;   /* box 넓이 */
+            height:40px;   /* box 높이 */
+            border:2px solid darkslategrey;
+            background-image: url(img/icon_ex.png);
+            background-size:468px 456px;   /* image size 확대 or 축소*/          
+            background-position: -205px -219px; /* image 위치 고정 */
+        }
+        .button{
+            /* inline-block - block 둘다 사용가능하지만 design 배치 등 이슈가 발생할 수 있음 */
+            display: block; 
+            width: 183px;
+            height: 45px;
+            background-image: url(img/kakao_login_img.png);
+            /* border: 2px solid blue; */
+            background-repeat: no-repeat;
+            border-radius: 0;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="icon">
+
+    </div>
+
+    <a href="#" class="button"></a>
+    <!-- 누비용 -->
+    <!-- <img src="img/kakao_login_img.png" alt="">  -->
+
+
+</body>
+</html>

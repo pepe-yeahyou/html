@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css basic</title>
+        <style>
+            /* *{color: red;} */
+            b,p{color: violet;}
+            ul,li,ol,dd,dl {list-style: none;} 
+            #a{color: red;}
+            .a{color: aqua;}
+            #b {color: brown} /* 모든 자식들 에게 적용*/
+            .b {color : red}
+            .b > p {color: aqua;}
+            .b > p  {color:chartreuse} /* 직계 자식에게만 적용 */
+        </style>
+</head>
+<body>
+    <h3>태그 b,p는 보라색, <br>
+        id a는 빨강, 클래스 a는 아쿠아 <br>
+        id b는 브라운, 클래스 b는 빨강 <br>
+        1. b클래스의 p태그는 아쿠아 2. b클래스의 p 태그는 chartreuse <br>
+    </h3>
+    <b>색상체크</b>
+    <ul>
+        <li>일</li>
+        <li>이</li>
+    </ul>
+
+    <p id="a"> id a의 색깔은 빨간색</p>
+    <p class="a">class a의 색깔은 aqua</p>
+    <p class="a">class a의 색깔은 aqua</p>
+
+    <p id="b"> id b의 색깔은 brown</p>
+
+    <div>  
+        <p>상속이 없는 기본 B,P일때 색상은 violet</p> <!-- tag b,p 일때 violet -->
+        <p class="b"> class B일때 색상은 red</p> <!-- #class b일때 -->
+    </div>
+    <p class="b"> p태그이고, 클래스가 b일때 색상은 red</p>
+
+
+    <div class="b">
+        <ul>
+            <li class="b"><p> div class가 b일때 li class가 p일때 색상은 aqua일까 chartreuse일까?</p></li>
+            <li><p id="b"> CLASS가 b이고 ID가 b일때 색상은 brown</p></li> 
+        </ul>
+    </div>
+
+
+</body>
+</html>

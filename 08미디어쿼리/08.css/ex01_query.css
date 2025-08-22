@@ -1,0 +1,19 @@
+/* 최소 너비 767px 
+   device 가로 크기 767px 이상에서만 동작하는 디자인
+*/
+
+@media(min-width:767px){
+    .title{
+        background-color: antiquewhite;
+        color:chartreuse;
+        
+    }
+}
+/* device width 767px 이하에서만 동작하는 design */
+@media(max-width:766px){
+    .title{
+        background-color: aqua;
+        color: violet;
+    }
+}
+

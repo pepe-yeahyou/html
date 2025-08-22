@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {padding: 0; margin: 0;}
+        .box {
+            width: 500px;
+            overflow: hidden;
+            border: 1px solid #777;
+            margin: 0 auto;
+        }
+        .item {
+            float: left;
+            width: 50%;
+            border: 1px solid #777;
+            box-sizing: border-box;
+        }
+        .content {margin-top: 50px; border: 1px solid #777;}
+        .price, .btn-area {overflow: hidden;}
+        .left {float: left;}
+        .right {float: right;}
+
+        .btn-area > button {width: 50%;}
+
+    </style>
+</head>
+<body>
+    
+    <div class="box">
+        <div class="item">
+            사진..
+        </div>
+        <div class="item">
+            <p>제목:....</p>
+            <p>내용:.....</p>
+            <div class="content">
+                <div class="price">
+                    <p class="left">가격</p>
+                    <p class="right">10000원</p>
+                </div>
+                <div class="btn-area">
+                    <button type="button" class="left">장바구니</button>
+                    <button type="button" class="right">구매하기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

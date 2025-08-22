@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>float</title>
+    <style>
+        .float{
+            width: 500px;
+            margin: 0 auto;
+            border: 2px solid cyan;
+            /* 예외처리#2 */
+            overflow: hidden;
+        }
+
+        /* 예외처리 #1 */
+        /* .float:after {content:""; display: block; clear:both;} */
+
+
+        .item{
+            /* display: inline-block; */
+            border: 2px solid green;
+            /* item에 float을 적용하면, 부모 태그가 item을 포함하지 못하는 현상이 발생
+               즉슨, 부모에 특정문법을 적용해서 반드시 해소 필요
+               1. 가상요소(class or id):after{content:"";display:block;clear:both;} 
+               2.overflow: hidden */
+
+            float:left;
+            overflow: hidden;
+        }
+            .wrap{
+                width : 300px;
+                border : 2px solid red;
+                margin: 0 auto;
+                overflow: hidden;
+            }
+            .left{
+                float: left;
+                border: 2px solid gold;
+
+            }
+            .right{
+                float: right;
+                border: 2px solid green;
+            }
+
+    </style>
+</head>
+<body>
+
+    <form action="#">
+        <div class="float">
+            <div class="item">test</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+        </div>
+
+        <div class="wrap">
+            <div class="left">왼쪽</div>
+            <div class="left">왼쪽</div>
+            <div class="right">오른쪽</div>
+        </div>
+
+
+
+    </form>
+    
+</body>
+</html>

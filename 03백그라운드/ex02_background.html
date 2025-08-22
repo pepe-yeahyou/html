@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background basic2</title>
+
+    <style>
+        .box{
+            height: 500px;
+            border: 2px solid darkgray;
+            background-image: url('img/puppy.webp');
+            background-repeat: no-repeat;
+            /* background-size: 100% 100%; */
+            background-size: contain; /*이미지가 잘리지 않게하고 나머지를 채움*/
+            background-size: cover; /*빈공간없이 꽉 채우고 이미지를 자름*/
+        }
+
+        .section
+        {
+            border: 2px solid cyan;
+            height: 700px;
+            background-image:url('img/puppy.webp');
+            background-size: cover;
+            background-attachment: fixed; /*default : scroll*/
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <div class="box">
+        <p style="color : red; text-align: center;">커여운 댕댕이</p>
+    </div>
+
+    <section class="section">
+        
+    </section>
+
+    <section class="height:1000px">
+
+    </section>
+    
+</body>
+</html>

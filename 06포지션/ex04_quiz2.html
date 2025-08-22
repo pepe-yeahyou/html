@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position quiz02</title>
+    <style>
+        *{ padding:0; margin:0; }
+        .box{
+            width:500px;
+            margin:0 auto;
+            border: 2px solid black;
+            position: relative; 
+            padding: 10px;
+            padding-left: 100px;
+            
+        }
+        .img{
+            width : 50px;
+            height : 50px;
+            position:absolute;
+            left : 15px;
+            top : 15px;
+        }
+        .text > textarea{
+            padding : 5px;
+            font-size : 15px;
+            box-sizing: border-box;
+            width : 100%;
+            min-height: 150px; /* 최소 높이고정 스크롤 생성기 */
+            
+        }
+        .ctrl{overflow: hidden;}
+        .left{float: left;}
+        .left > input {display:block;}
+        .right{float: right;}
+        .content{
+            /* border: 2px solid black; */
+            overflow:hidden
+        }        
+        .content > button{
+            float: right;
+            margin : 2px;
+        }
+        .content > h3 { padding-bottom : 3px;}
+        .content > label > input { width : 300px;}
+        .content > label > textarea { 
+            margin: 2px;
+            width : 300px;  
+            position : relative;
+            /* left : 8px; */
+            margin-bottom : 0;
+        }
+    </style>
+</head>
+<body>
+    <form action="#">
+        <div class="box">
+            <img class="img" src="img/pepe.jpg" alt="그거">
+            <div class="text">
+                <textarea name="ㅇㅇ" placeholder="힌트: 이미지영역을 position:absolute를 사용합니다."></textarea>
+                <div class="ctrl">
+                    <div class="left">
+                        <input type="text">
+                        <input type="text" style="margin-top:1px;">
+                    </div>
+                    <button class="right">등록하기</button>
+                </div>
+            </div>
+        </div>
+    <div class="box">
+        <img class="img" src="img/pepe.jpg" alt="그거">
+        <div class="content">
+            <button>수정</button>
+            <button>삭제</button>
+            <label for="sub">
+                제목 : <input type="text" id="sub" placeholder="제목을 입력하세요"><p></p>
+            </label>
+            <label for="con">
+                내용 : <textarea name="#" id="con" placeholder="내용을 입력하세요" style="min-height: 80px;" ></textarea>
+            </label>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

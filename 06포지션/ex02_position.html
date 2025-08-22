@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position basic</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        p{
+            border: 2px solid midnightblue;
+            height: 100px;
+        }
+        .content{ 
+            width:500px;
+            margin: 0 auto;
+        }
+        .box1{background-color:chartreuse ; }
+        .box2{
+            background-color:cornflowerblue ;
+            position : relative;
+            left: 10px;
+            top: 10px;
+            /* 
+            relative는 상대좌표(내 위치)를 기준으로 이동
+            absolute는 절대좌표(상위 클래스)를 기준으로 이동
+            */
+         }
+        .box3{background-color:crimson ; }
+        
+        
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <p class="box1">박스</p>
+        <p class="box2">박스</p>
+        <p class="box3">박스</p>
+    </div>
+    
+</body>
+</html>

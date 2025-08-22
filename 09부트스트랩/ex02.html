@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap basic - grid</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+
+    <h3>그리드 시스템</h3>
+    <!-- 
+        container 또는 container-fluid 클래스 아래에
+        row 클래스를 넣고 col-xx-xx 클래스로 크기를 잡는다.
+     -->
+
+     <!-- 모바일 환경에서 2칸, 브라우저 환경에서는 6칸  (나누고자하는사이즈/총사이즈)
+          즉, 모바일 2/12 -> 6 (col-sm-6)
+          브라우저 6/12 -> 2 (col-lg-2)
+    
+     -->
+       
+    
+     <div class="container">
+        <div class="row">
+            <div class="col-lg-2">박스</div>
+            <div class="col-lg-2">박스</div>
+            <div class="col-lg-2">박스</div>
+            <div class="col-lg-2">박스</div>
+            <div class="col-lg-2">박스</div>
+            <div class="col-lg-2">박스</div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6 col-xs-6">박스</div>
+            <div class="col-sm-6 col-xs-6">박스</div>
+            <div class="col-sm-6 col-xs-6">박스</div>
+            <div class="col-sm-6 col-xs-6">박스</div>
+            <div class="col-sm-6 col-xs-6">박스</div>
+            <div class="col-sm-6 col-xs-6">박스</div>
+
+        </div>
+
+     </div>
+
+     <hr>
+     <!-- web 환경에선 4칸, 태블릿에서 3칸, 모바일에서 1칸 -->
+    
+     <div class="container" style="background-color: antiquewhite;">
+        <div class="row">
+            <div class="col-md-3 col-sm-4 col-xs-12">  web환경4칸</div>
+            <div class="col-md-3 col-sm-4 col-xs-12"> web환경4칸</div>
+            <div class="col-md-3 col-sm-4 col-xs-12"> web환경4칸</div>
+            <div class="col-md-3 col-sm-4 col-xs-12"> web환경4칸</div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 col-sm-4 col-xs-12">태블릿환경3칸</div>
+            <div class="col-md-3 col-sm-4 col-xs-12">태블릿환경3칸</div>
+            <div class="col-md-3 col-sm-4 col-xs-12">태블릿환경3칸</div>
+            
+        </div>
+        <div class="row">
+            <div class="col-md-3 col-sm-4 col-xs-12">모바일환경1칸</div>
+        </div>
+     </div>
+    
+</body>
+</html>

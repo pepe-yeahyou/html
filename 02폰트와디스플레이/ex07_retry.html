@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex07_retry</title>
+
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            list-style-type: none;
+            /* background: black; */
+        }
+        .bg{
+            background: black;
+            text-align: center;
+        }
+        .menu_bg{background-color: black;}
+        .menu{
+            /* border : 2px solid white; */
+            text-align: center;           
+
+        }
+        .menu > li{
+            /* border : 2px solid red; */
+            display:inline-block; 
+            text-align: center;
+            width: 100px;
+            height: 100px;
+            line-height: 100px;
+            background:gray;
+        }
+        /* .menu > li > a {
+            text-align: center;
+            color : yellow;
+            text-decoration: none;
+        } */
+
+        .menu > li > input {
+            text-align: center;
+            color : yellow;
+            text-decoration: none;
+        }
+        .menu > li:hover{
+            background: lime;
+            border-bottom: 4px solid red;
+        }
+        /* .menu > li:active
+        {
+            
+        } */
+        .din{
+            color:greenyellow
+        }
+        .clame{
+            text-align: center;
+            border : 2px solid red;
+            color:cyan;
+        }
+        .dec > li{
+            display: inline-block;
+            text-align: center;
+            border : 2px solid yellow;
+            color:cyan;
+        }
+
+    </style>
+
+</head>
+<body>
+    <form action="#">
+    <div class="bg">
+        <img src="css3.png" width="20%" height="20%">
+    </div>
+
+    <div class="menu_bg">
+        <ul class="menu"> 
+            <h1 class="din"> 오늘의 저녁메뉴는?</h1>
+            <!-- <li><a href="#">짜장면</a></li>
+            <li><a href="#">탕수육</a></li>
+            <li><a href="#">짬뽕</a></li>
+            <li><a href="#">우동</a></li>
+            <li><a href="#">깐풍기</a></li> -->
+           
+            <li><input type="radio" name="dinner">짬뽕</li>
+            <li><input type="radio" name="dinner">짜장면</li>
+            <li><input type="radio" name="dinner">탕수육</li>
+            <li><input type="radio" name="dinner">깐풍기</li>
+            <li><input type="radio" name="dinner">우동</li>
+            
+        </ul>
+        <ul class="clame">
+            <li>먹고싶은 것을 적어봐 : <input type="textarea" placeholder="ex)짬뽕" required ></li>
+            <li style="color:aquamarine">배달할 장소를 골라봐: <select style="color:red">
+                <option>Select</option>
+                <option>마카오반점</option>
+                <option>칭따오각</option>
+                <option>알았다해</option>
+            </select>
+                
+            </li>
+            <ul class="dec">
+            <li align="center"><input type="submit" value="먹어"></li>
+            <li align="center"><input type="reset" value="안먹어"></li>
+            </ul>
+            
+        </ul>
+    </div>
+    </form>
+</body>
+</html>

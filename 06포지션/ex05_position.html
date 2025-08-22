@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    
+    <style>
+        *{ padding: 0; margin:0 ;}
+        #header{
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 5; /* 포지션이 겹칠때(중첩), z축의 순서를 지정(우선순위) */
+        }
+        ul, li { list-style: none;}
+        .logo{
+            text-align: center;
+            padding: 10px 0;
+            background-color:blanchedalmond
+        }
+        .gnb{
+            background-color: chartreuse;
+            text-align: center;
+        }
+        .menu > li:hover{
+            background-color: cyan;
+            border-bottom: 5px solid red;
+        }
+
+        .menu > li{
+            display: inline-block;
+            /* width: 50px;            
+            height: 50px;
+            line-height: 50px; */
+        }
+        .menu > li > a{
+            display: block; /* 크기 지정가능*/
+            padding: 10px 20px;
+            text-decoration: none; /* 밑줄삭제 */
+            color:red;
+        }
+
+
+        #section{
+            height: 1000px;
+            background-color: cornflowerblue;
+            /* logo height : 325px + menu height 44px */
+            margin-top: 369px; 
+        }
+
+        .action-btn{
+            position: fixed;
+            right: 10px;
+            top: 20px;
+            z-index: 10;
+        }
+
+        .stic{
+            position: sticky;
+            left: 0;
+            top: 269px;
+            z-index: 30;
+            text-align: center;
+            background-color: cornflowerblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="action-btn">TOP</div>
+
+    <header id="header">
+        <div class="logo">
+            <img src="img/pepe.jpg" alt="pepe" style="height:300px">
+        </div>
+
+        <nav class="gnb">
+            <ul class="menu">
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+                <li><a href="#">메뉴</a></li>
+            </ul>
+        </nav>
+
+        <footer>
+
+        </footer>
+
+    </header>
+
+    
+
+    <section id="section">
+        sadsd
+
+    </section>
+
+    <!-- position sticky 특정 높이에서 position이 fixed
+     1. top 속성에 fixed되는 위치를 지정
+     2. 부모속성에 overflow가 있으면 안됨.
+    -->
+
+    <div class="stic">포지션 sticky</div>
+
+    <section id="section" style="margin:0">
+        ....내용...
+    </section>
+    
+</body>
+</html>

@@ -1,0 +1,72 @@
+* {
+    margin:0;
+    padding:0;
+}
+
+.box {
+    background-color: yellow;
+    padding:10px;
+}
+
+.box .item{
+    background-color: green;
+    width:50px;
+    height:50px; 
+    margin: 10px;;
+}
+.container{
+    background-color: aqua;
+    /* container의 배치유형 (block 형태)*/
+    /* display: flex;     */
+    /* container의 배치유형 (inline 형태)*/
+    display: inline-flex;
+
+}
+.container-rev{
+    display:flex;
+    flex-direction: row-reverse;
+}
+.container-wrap{
+    display:flex;
+    /* flex-wrap: wrap; */
+    /* 한번에 속성을 주고싶을때 flex-flow 속성*/
+    flex-flow: row-reverse wrap;
+}
+
+.container-just{
+    /* border:2px solid red; */
+    /* height: 500px; */
+    display:inline-flex;
+    flex-flow:row wrap;
+    justify-content: flex-start;  /* 기본값 */
+    justify-content: flex-end;    
+    justify-content: center;    
+    justify-content: space-between; /* 양끝에 붙이고 균등분배 */
+    justify-content: space-around; /* item을 균등분배 */ 
+}
+
+.align_item{
+    display:flex;
+    flex-flow : row wrap;
+    height: 200px; /* 높이지정*/
+    align-items : stretch; /* default */
+    align-items : flex-start;
+    align-items : flex-end;
+    align-items : center;
+    align-items : baseline; /* 아이템 크기와 상관없이 text기준으로 상자를 맞춤*/
+
+}
+
+.align_cont{
+    display:flex;
+    flex-flow: row wrap;
+    height:200px;
+    align-content: flex-start;
+    align-content: flex-end;
+    align-content: center;
+    align-content: space-between; /* 양끝에 붙이고 균등분배 */
+    align-content: space-around; /* 균등분배 */
+
+
+}
+

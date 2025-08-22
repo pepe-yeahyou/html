@@ -1,0 +1,5 @@
+/* 다른 css 파일을 참조하려면 import 속성을 사용 */
+@import url('common.css');
+
+/* css문법 */
+p {color:blueviolet}

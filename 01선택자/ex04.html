@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        input[name=a]{color: red;}
+        input[name=b]{color: blue;}
+        img[alt=이미지1]{border:1px solid red}
+        img[alt=이미지2]{border-bottom:5px solid violet}
+        /* 특정 속성의 문자열를 포함하는 태그*/
+        .box > li[class*=col] {color:red}
+
+    </style>
+
+
+</head>
+<body>
+    <input type="text" name="a"> 
+    <input type="text" name="b"> 
+    <input type="text" name="c"> 
+    
+    <p></p>
+    <img src="#" alt="이미지1" name="a">
+    <img src="#" alt="이미지2" name="b">
+    
+    <ul class="box">
+        <li class="col">목록1</li>
+        <li class="col-2">목록2</li>
+        <li class="col-3">목록3</li>       
+    </ul>
+    
+    
+</body>
+</html>

@@ -1,0 +1,172 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+ul, dd, dl, li , a {
+    text-decoration: none;
+}
+
+.head_box{
+    /* border: 2px solid black; */
+    padding : 15px 15px;
+    position: relative;
+}
+
+.head1{
+    display: inline-block;
+    /* border: 2px solid gray; */
+    position:absolute;
+    top: 20px;
+    left: 20px;
+}
+.head1 > li{
+    /* border: 2px solid red; */
+    display: inline-block;
+}
+
+.head2 p{
+    text-align: center;
+    /* border: 2px solid red; */
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.head3{
+    position: absolute;
+    /* border: 2px solid red; */
+    right: 20px;
+    top: 20px; 
+}
+.head3 > li{
+    display: inline-block;
+}
+
+#icon01{
+    background-image: url('../07.img/social.png');
+    background-size: 150px;
+    background-position: 0px, 15px;
+    /* background-repeat: no-repeat; */
+    width: 36px;
+    height: 35px;
+}
+
+#icon02{
+    background-image: url('../07.img/social.png');
+    background-size: 150px;
+    background-position: -37px, 15px;
+    /* background-repeat: no-repeat; */
+    width: 36px;
+    height: 35px;
+}
+
+#icon03{
+    background-image: url('../07.img/social.png');
+    background-size: 150px;
+    background-position: -74px, 15px;
+    /* background-repeat: no-repeat; */
+    width: 36px;
+    height: 35px;
+}
+
+#icon04{
+    background-image: url('../07.img/social.png');
+    background-size: 150px;
+    background-position: -112px, 15px;
+    /* background-repeat: no-repeat; */
+    width: 36px;
+    height: 35px;
+}
+
+.head_menu{
+    padding : 30px;
+    text-align: center;
+    border-bottom : 3px solid red;
+}
+.head_menu > ul > li{
+    display: inline-block;
+}
+.head_menu > ul > li > a {
+    padding: 30px;
+}
+
+/* 메인영역 */
+
+.con1{
+    background-image: url('../07.img/main.jpg');
+    background-size:cover;
+    height: 500px;
+}
+
+.con1 > h1{
+    padding-top: 100px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+}
+.con1 > p{
+    padding-top: 50px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.con2{
+    text-align: center;
+    font-weight: 700;
+    border-bottom: 3px dotted darkgray;
+}
+
+.con2 p{
+    margin: 5px 0;    
+}
+
+.con3{
+    margin: 0 auto;
+    overflow: hidden;
+    width: 50%;
+    height: 500px;
+}
+
+.con3_item{
+    float: left;
+    /* width: 500px; */
+    width: 33%;
+    box-sizing: border-box;
+    height: 100%;
+}
+.con3_item > img{
+    width: 100%;
+    height: 75%;
+}
+
+.con3_item > p {
+    color:gainsboro;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* foot part */
+
+
+.foot{
+    border-top:2px solid darkgray;
+    display: inline-block;
+    overflow: hidden;
+    width: 100%;
+}
+
+.foot_left{
+    padding : 5px 10px;
+    float: left;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.foot_right{
+    padding : 5px 10px;
+    float: right;
+    font-size: 15px;
+}

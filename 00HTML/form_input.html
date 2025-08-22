@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>사용자에게 받을 데이터를 서버로 전송할때 form 태그를 사용</h2>
+    
+    <!-- form action을 추적하면 뭔가 찾을수있다-->
+    <form action="#">
+        ID : <input type="text"> <br>
+        PW : <input type="password"> <br>
+        E-MAIL : <input type="email"> <br>
+        Number : <input type="number"> <br>
+        Color : <input type="color"> <br>
+        Date : <input type="date"> <br>
+        Time : <input type="datetime-local"> <br>
+        <!-- radio 또는 checkbox 경우 반드시 name이라는 속성으로 그룹핑해야한다. 안그러면 따로놀음 -->
+        <!-- name은 식별자이므로 반드시 설정해야함 -->
+        Major : 
+        <input type="radio" name="Major"> 철학
+        <input type="radio" name="Major"> 수학
+        <input type="radio" name="Major"> 물리학
+        <input type="radio" name="Major"> 화학
+        
+        <br>
+        Hobby : 
+        <input type="checkbox" name="hobby"> 독서
+        <input type="checkbox" name="hobby"> 등산
+        <input type="checkbox" name="hobby"> 운동
+        <input type="checkbox" name="hobby"> 산책
+        
+        <br>
+        Telecom :
+        <select>
+            <option value="">선택</option>
+            <option value="">SKT</option>
+            <option value="">KT</option>
+            <option value="">LG</option>
+        </select>
+
+        <br>
+        Comment : 
+        <textarea rows="5" cols="30"></textarea><br>
+
+        <!-- value는 해당 input type의 naming을 하는 옵션-->
+        <input type="reset" value="reset">
+        <input type="button" value="존나쓸모없는버튼">
+        <!-- 데이터를 서버로 전송하는 버튼 form태그의 action으로 전송-->
+        <input type="submit" value="제출">
+
+    </form>
+
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>margin</title>
+
+    <style>
+        .mg > p{
+            width: 300px;
+            height: 100px;
+            border: 2px solid gold;
+            margin: 50px;
+        }
+        .mg > h1{
+            margin: 40px;
+        }
+
+        /* margin을 통한 중앙배치 (정렬아님) */
+        .center{
+            width: 300px;
+            /* height: 200px; */
+            border: 2px solid gray;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .test1{
+            display: inline-block;
+            margin: 1px solid black;
+        }
+        .test2 li{
+            width: 10px;
+            height: 10px;
+            display: inline-block;
+            margin: 1px solid black;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <form action="#">
+        <div class="mg">
+            <p>
+                마진이란.. 마진은 상자의 바깥 여백입니다.                
+            </p>
+            <h1 style="color:red">마진은 서로 중첩됩니다.</h1>    
+        </div>
+
+        <div class="center">
+            박스 상자 가운데 배치하기
+        </div>
+
+        <div class="test1">
+            <ul class="test2">
+                <li style="margin: 2px solid black; text-align: center;">asdassss</li>
+                <!-- <li>2</li> -->
+                <!-- <li>3</li> -->
+            </ul>
+        </div>
+
+
+    </form>
+    
+</body>
+</html>

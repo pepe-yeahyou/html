@@ -1,0 +1,139 @@
+/* 기본 속성들 */
+/* css setting */
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul, li, ol, dd, dl{
+    list-style: none;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+}
+
+body {
+    background-image: url('images/bg.png');
+    /* background-repeat default : no-repeat */
+    /* background-repeat: no-repeat; */
+}
+
+/* header part */
+
+.logo{
+    text-align: center;
+    padding: 20px 0;
+}
+
+.menu{
+    background-color: black;
+    text-align: center;
+}
+
+.menu > ul > li{
+    display: inline-block;
+}
+
+.menu > ul > li > a {
+    display: block;
+    padding: 15px 20px;
+    color: beige;
+    font-size: 20px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.menu > ul > li > a:hover {
+    background-color: darkgray;
+    border-bottom: 5px solid red;
+}
+
+.top {
+    position: fixed;
+    right : 30px;
+    top : 30px;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    background-color: red;
+    text-align: center;
+    cursor: pointer;
+    /* z-index: 10; */    
+}
+
+/* article part */
+
+.slider{
+    background-color: aliceblue;
+    padding: 30px 0;
+}
+
+.slider > ul {
+    overflow:hidden;
+    width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+.slider > ul > li {
+    width: 25%;
+    float: left;
+    box-sizing: border-box;
+}
+
+/* sticky part */
+
+.sub_menu{
+    background-color: chartreuse;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+
+.sub_menu > ul > li{
+    display: inline-block;
+}
+
+.sub_menu > ul > li > a{
+    display: block;
+    padding: 20px 15px;
+    font: 900;
+    text-decoration: none;
+}
+
+
+
+/* section part */
+/* section {
+    position: relative;
+} */
+
+.box{
+    width : 700px;
+    margin: 0 auto;
+    /* text-align: center; */
+    position:relative;
+}
+
+.left{
+    position: absolute;
+    top: 10px;
+    left: -220px;
+}
+
+.right{
+    position: absolute;
+    top: 10px;
+    right: -220px;
+}
+
+.box .left img {
+    display: block;
+}
+.box .right img {
+    display: block;
+}

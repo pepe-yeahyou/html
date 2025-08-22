@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box-sizing</title>
+    <style>
+        .boxsize{
+            width: 300px;
+            height: 100px;
+            /* line-height와 height를 동일한 값을 줄때 padding / margin 및 전체 높이 등 고려해야됨 (전체영역-margin or padding*/
+            line-height: 40px;
+            padding: 30px;
+            border: 2px solid black;
+            /* boxsizing option 매우 중요 */
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <form action="#">
+        <div class="boxsize">
+            <p>박스 사이즈 옵션
+                box-sizing
+            </p>
+
+        </div>
+    </form>
+</body>
+</html>

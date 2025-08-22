@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+ul,li{
+    list-style:none
+}
+
+header{
+    /* position:relative; */
+    position:fixed;
+    left:0;
+    top:0;
+    background-color: bisque;
+    width: 100%;
+}
+
+header > h3 {
+    margin: 20px 0;
+    font-size:40px;
+    text-align: center;
+}
+.social {
+    position: absolute;
+    left:10px;
+    top:0;
+    overflow: hidden;
+}
+
+.social > li{
+    float:left;
+    width: 32px;
+    height: 32px;
+    text-indent: -9999px;
+    background-image: url('../07.img/social.png');
+    background-repeat: no-repeat;
+}
+/* li 태그 자식 활용 */
+.social > li:nth-child(2){
+    background-position: -32px 0; /* 좌우 / 위아래 */
+}
+.social > li:nth-child(3){
+    background-position: -64px 0;
+}
+.social > li:nth-child(4){
+    background-position: -96px 0;
+}
+
+.login-menu{
+    position: absolute;
+    right:20px;
+    top:0;
+    overflow: hidden;
+}
+
+.login-menu > li{
+    margin-left: 10px;
+    float:left
+}
+.login-menu > li > a{
+    color: black;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.main-menu{
+    text-align: center;
+}
+
+.main-menu > ul > li{
+    display: inline-block;
+}
+.main-menu > ul > li > a{
+    padding: 30px 20px;
+    display: block;
+    text-decoration: none;
+    color : black;
+}
+
+.main-menu > ul > li > a:hover{
+    background-color: gainsboro;
+    border-bottom: 4px solid chartreuse;
+}
+
+/* article */
+
+#article{
+    background-image: url('../07.img/bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 500px;    
+    border-top: 3px solid red;
+    margin-top: 180px;
+}
+
+#article > h3 {
+    margin-top: 70px;
+    font-size: 50px;
+    text-align: center;
+    color:azure
+}
+
+#article > p {
+    margin-top: 10px;
+    font-size: 30px;
+    text-align: center;
+    color: azure;
+}
+
+#section > h3{
+    padding: 10px 0;
+    text-align: center;
+    border-bottom: 3px dashed darkgrey;
+}
+
+.box{
+    width: 960px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.inner{
+    display: inline-block;
+    float:left;
+    width:33.3333%;
+    text-align:center;
+    color:blueviolet
+}
+
+#footer{
+    overflow: hidden;
+    padding:10px;
+    border-top:3px solid bisque;
+    margin-top: 50px;
+}
+
+.left{
+    float: left;
+}
+.right{
+    float: right;
+}

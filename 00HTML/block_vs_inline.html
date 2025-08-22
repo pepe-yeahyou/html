@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>block vs inline</title>
+</head>
+<body>
+    <!-- 
+    블럭태그
+    1. 블럭태그는 박스의 크기를 가지고 자동 줄바꿈 
+    2. 블럭태그 내에서 블럭태그 or 인라인태그 둘다 들어갈수있음
+    -->
+
+    <h3>블럭태그</h3>
+    <p>블럭태그</p>
+    <ul>
+        <li>블럭태그</li>
+    </ul>
+    <p>블럭태그</p>
+    <div>블럭태그</div>
+    
+    <!-- 
+    인라인태그
+    1. 인라인 태그는 줄 바꿈이 없음
+    2. 인라인 태그 내에는 인라인 태그만 들어가야만 한다
+    -->
+
+    <a>인라인 태그</a>
+    <img src="#" alt="없?음">
+    <strong>인라인태그</strong>
+    <i>인라인 태그</i>
+    <span>인라인 태그</span>
+    <!-- 아래 태그는 구조적으로 잘못된 문법 -->
+    <a href="#">
+        <div>
+            <img src="#" alt="ㅁ?ㄹ">
+        </div>
+    </a>
+    <!-- 아래 태그는 구조적으로 정상적인 문법 -->
+    <a href="#">
+        <span>
+            <img src="#" alt="뭐?지">
+            <i>아이콘</i>
+        </span>
+    </a>
+
+</body>
+</html>

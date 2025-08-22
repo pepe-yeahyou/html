@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form_tag2
+    </title>
+</head>
+<body>
+    <h2>form에서 활용하는 다양한 속성</h2>
+    
+    <form action="#">
+        <fieldset>
+            <legend>
+                입력양식에 힌트를 줄때 사용
+                <!-- <fieldset>
+                    <legend>중첩 쌉가능</legend>
+                </fieldset> -->
+            </legend>
+
+            <!-- label은 input과 연결되서 웹접근성 향상 목적으로 사용
+                label의 for 속성과 input의 id 속성과 연결되어 세트로 사용 
+                required는 값을 필수로 지정하게 하는 속성
+                pattern은 정규표현식 문법을 사용하여 특정 값만 입력받도록 세팅
+                title은 pattern과 세트로 사용하며, 오류시 부가 설명 출력
+                checked는 미리 체크하는 속성값
+            -->
+
+
+            <label for="id"> 아이디 : </label>
+                <input type="text" id="id" placeholder="뭘까요?" required>
+            <br>
+            <label for="call"> 전화번호 : </label>
+                <input type="text" id="call" pattern="\d{3}-\d{4}-\d{4}" placeholder="000-0000-0000" required title="휴대번호는 010-0000-0000 형식이어야합니다">
+            <!-- <label for="pw"> 패스워드 : </label>
+                <input type="password" name="" id="pw"> -->
+            
+            <br>
+            <label for="check"">화긴</label>
+            <input type="checkbox" id="check" required checked>
+            
+            <br>
+            <input type="submit" value="전송">
+            <input type="reset" value="취소">
+
+            
+
+            
+        </fieldset>
+
+        
+
+
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position quiz</title>
+    <style>
+        *{ padding:0; margin:0; }
+        .box{
+            width:500px;
+            margin:0 auto;
+            border: 2px solid black;
+            position: relative; 
+            padding: 10px;
+            padding-left: 130px;
+            
+        }
+        .img{
+            width : 100px;
+            height : 100px;
+            position:absolute;
+            left : 15px;
+            top : 15px;
+        }
+        .text > textarea{
+            padding : 5px;
+            font-size : 15px;
+            box-sizing: border-box;
+            width : 100%;
+            min-height: 150px; /* 최소 높이고정 스크롤 생성기 */
+            
+        }
+        .ctrl{overflow: hidden;}
+        .left{float: left;}
+        .left > input {display:block;}
+        .right{float: right;}
+        
+    </style>
+</head>
+<body>
+    <form action="#">
+        <div class="box">
+            <img class="img" src="img/pepe.jpg" alt="그거">
+            <div class="text">
+                <textarea name="ㅇㅇ" placeholder="힌트: 어쩌구 저쩌구"></textarea>
+                <div class="ctrl">
+                    <div class="left">
+                        <input type="text">
+                        <input type="text" style="margin-top:5px;">
+                    </div>
+                    <button class="right">등록버튼</button>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

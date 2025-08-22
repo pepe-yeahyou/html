@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+
+    <style>
+    .box > div {
+        border: 5px solid red;
+        display: inline; /* 현 상태를 inline으로 강제 변경 (크기 지정불가)*/
+        display: block; /* 현 상태를 block으로 강제 변경 (크기 지정불가)*/
+        display: inline-block;
+    }
+
+    .list span, .list strong {
+        border: 5px solid #385;
+        display: block
+    } 
+    /* inline 성질에선 box 크기를 지정할 수 없다. block에서만 지정 가능함 */
+    .nav > li {
+        list-style: none;
+        border: 3px solid red;
+        display: inline-block;  /* inline일 경우 넓이/높이 크기지정 불가 inline block일경우 크기 지정 가능*/
+        width: 100px;
+        height: 100px;
+        line-height: 100px;
+        text-align: center;
+    }
+
+    .msg {
+        border: 10px solid red;
+        display :none;
+    }
+
+    </style>
+
+
+</head>
+<body>
+
+    <div class="box">
+        <div>div1</div>
+        <div>div2</div>
+        <div>div3</div>
+    </div>
+
+    <div class="list">
+        <span>스판</span>
+        <span>스판</span>
+        <strong>스트롱</strong>
+    </div>
+
+    <ul class="nav">
+        <li>에라이1</li>
+        <li>에라이2</li>
+        <li>에라이3</li>
+    </ul>
+
+    <div class="msg">
+        아이디와 비밀번호를 확인하세요
+    </div>
+    
+</body>
+</html>
